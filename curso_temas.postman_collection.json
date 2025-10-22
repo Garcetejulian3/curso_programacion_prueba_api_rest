@@ -1,0 +1,166 @@
+{
+	"info": {
+		"_postman_id": "89b0bba8-408c-4a1e-a7eb-182be7b15474",
+		"name": "curso_temas",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48818401",
+		"_collection_link": "https://garcetejulian3-5287577.postman.co/workspace/Julian-Garcete's-Workspace~f42cb131-bfdc-4670-80a6-1ebb04d32933/collection/48818401-89b0bba8-408c-4a1e-a7eb-182be7b15474?action=share&source=collection_link&creator=48818401"
+	},
+	"item": [
+		{
+			"name": "Crear_cursos",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"nombre\":\"Spring boot con java \",\r\n    \"modalidad\":\"Presencial\",\r\n    \"fecha_finalizacion\":\"Diciembre 21\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/curso/crear",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"curso",
+						"crear"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Crear Temas y asignar a un curso ",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"nombre\":\"Base de datos con Python\",\r\n    \"descripcion\":\"Seccion ya avanzada de programacion con Python\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/tema/crear/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"tema",
+						"crear",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Traer todos los cursos",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/curso/cursos",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"curso",
+						"cursos"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Traer todos los cursos cuyo nombre contenga java",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/curso/java",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"curso",
+						"java"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Editar un curso ",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id_curso\":3,\r\n    \"nombre\":\"Base de datos\",\r\n    \"modalidad\":\"Online-Presencial\",\r\n    \"fecha_finalizacion\":\"Diciembre 21\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/curso/editar",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"curso",
+						"editar"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Traer todos los temas de un determinado curso ",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/tema/curso/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"tema",
+						"curso",
+						"1"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
